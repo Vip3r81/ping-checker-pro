@@ -149,10 +149,16 @@
             font-size: 1rem;
         }
 
-        .nav-links {
+        .nav-right {
             display: flex;
             align-items: center;
             gap: 24px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 20px;
             list-style: none;
             margin: 0;
             padding: 0;
@@ -167,6 +173,30 @@
         }
 
         .nav-links a:hover { color: white; }
+
+        .bmc-btn-container {
+            display: inline-flex;
+            align-items: center;
+            min-height: 38px;
+        }
+
+        .bmc-btn-container .bmc-btn {
+            height: 38px !important;
+            padding: 0 16px !important;
+            font-size: 0.88rem !important;
+            border-radius: 9999px !important;
+            line-height: 38px !important;
+            box-shadow: 0 4px 14px rgba(255, 221, 0, 0.3) !important;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+            font-weight: 700 !important;
+            display: inline-flex !important;
+            align-items: center !important;
+        }
+
+        .bmc-btn-container .bmc-btn:hover {
+            transform: translateY(-2px) !important;
+            box-shadow: 0 6px 20px rgba(255, 221, 0, 0.5) !important;
+        }
 
         /* --- HERO SECTION --- */
         .hero-section {
@@ -551,6 +581,9 @@
         footer a:hover { text-decoration: underline; }
 
         @media (max-width: 990px) {
+            .nav-container { flex-wrap: wrap; gap: 16px; justify-content: center; }
+            .nav-right { flex-wrap: wrap; justify-content: center; gap: 16px; }
+            .nav-links { flex-wrap: wrap; justify-content: center; gap: 16px; }
             .showcase-grid, .showcase-grid.reverse { grid-template-columns: 1fr; }
             .workflow-grid { grid-template-columns: 1fr; gap: 20px; }
             .arrow-divider { transform: rotate(90deg); margin: 6px 0; }
@@ -569,14 +602,19 @@
             <div class="brand-icon">⚡</div>
             System & Network Tools
         </a>
-        <ul class="nav-links">
-            <li><a href="#ping-checker">Ping Checker Pro 2</a></li>
-            <li><a href="#ip-scanner">IP Scanner Pro</a></li>
-            <li><a href="#data-copier">DataCopier Pro</a></li>
-            <li><a href="#workflow">Workflow</a></li>
-            <li><a href="#comparison">Specs</a></li>
-            <li><a href="#download" style="color: var(--accent-cyan); font-weight: 700;">Download</a></li>
-        </ul>
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="#ping-checker">Ping Checker Pro 2</a></li>
+                <li><a href="#ip-scanner">IP Scanner Pro</a></li>
+                <li><a href="#data-copier">DataCopier Pro</a></li>
+                <li><a href="#workflow">Workflow</a></li>
+                <li><a href="#comparison">Specs</a></li>
+                <li><a href="#download" style="color: var(--accent-cyan); font-weight: 700;">Download</a></li>
+            </ul>
+            <div class="bmc-btn-container">
+                <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="pingcheckerpro" data-color="#FFDD00" data-emoji=""  data-font="Poppins" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff" ></script>
+            </div>
+        </div>
     </div>
 </nav>
 

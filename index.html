@@ -4,27 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
-    <title>Windows System & Network Tools | Ping Checker Pro 2, IP Scanner Pro, DataCopier Pro & ScreenCap</title>
-    <meta name="description" content="Download professional Windows utilities: Ping Checker Pro 2 for 7-day ICMP latency monitoring, IP Scanner Pro for multi-threaded subnet discovery & MAC vendor lookup, DataCopier Pro for high-speed resilient file copying, and ScreenCap for lightweight screenshot capture, OCR & vector annotation.">
-    <meta name="keywords" content="Ping Checker Pro 2, IP Scanner Pro, DataCopier Pro, ScreenCap, Windows network tools, system utilities, IP scanner, subnet scanner, ICMP ping, packet loss monitor, fast copy, unstoppable copier, file migration, timestamp preservation, screenshot tool, screen capture, OCR, auto-redact, IT tools">
+    <title>Windows System & Network Tools | Ping Checker Pro 2, IP Scanner Pro, DataCopier Pro, ScreenCap & ZipType</title>
+    <meta name="description" content="Download five professional Windows utilities: Ping Checker Pro 2 for 7-day ICMP latency monitoring, IP Scanner Pro for multi-threaded subnet discovery & MAC vendor lookup, DataCopier Pro for high-speed resilient file copying, ScreenCap for lightweight screenshot capture, OCR & vector annotation, and ZipType for system-wide text expansion with dynamic variables & rich-text snippets.">
+    <meta name="keywords" content="Ping Checker Pro 2, IP Scanner Pro, DataCopier Pro, ScreenCap, ZipType, Windows network tools, system utilities, IP scanner, subnet scanner, ICMP ping, packet loss monitor, fast copy, unstoppable copier, file migration, timestamp preservation, screenshot tool, screen capture, OCR, auto-redact, text expander, snippet manager, shortcode expansion, rich text snippets, IT tools">
     <meta name="author" content="System & Network Tools">
     <link rel="icon" type="image/x-icon" href="./app_icon.ico">
     <link rel="canonical" href="https://pingcheckerpro.com.au/">
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Windows System & Network Tools | Ping Checker Pro 2, IP Scanner Pro, DataCopier Pro & ScreenCap">
-    <meta property="og:description" content="Four essential Windows utilities for IT administrators: 7-day latency tracking, multi-threaded subnet device discovery, high-speed resilient file copying, and native screenshot capture with OCR & annotation.">
+    <meta property="og:title" content="Windows System & Network Tools | Ping Checker Pro 2, IP Scanner Pro, DataCopier Pro, ScreenCap & ZipType">
+    <meta property="og:description" content="Five essential Windows utilities for IT administrators and power users: 7-day latency tracking, multi-threaded subnet device discovery, high-speed resilient file copying, native screenshot capture with OCR & annotation, and system-wide text expansion.">
     <meta property="og:image" content="./pingcheckerpro.png">
     <meta property="og:url" content="https://pingcheckerpro.com.au/">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Windows System & Network Tools Suite">
-    <meta name="twitter:description" content="Professional ICMP latency tracking, multi-threaded IP subnet discovery, resilient high-speed file migration, and native screenshot OCR & annotation tools for Windows.">
+    <meta name="twitter:description" content="Professional ICMP latency tracking, multi-threaded IP subnet discovery, resilient high-speed file migration, native screenshot OCR & annotation, and system-wide text expansion for Windows.">
     <meta name="twitter:image" content="./pingcheckerpro.png">
 
-    <!-- Schema.org Structured Data for 4-App Suite -->
+    <!-- Schema.org Structured Data for 5-App Suite -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -86,6 +86,20 @@
             "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
             "downloadUrl": "https://github.com/Vip3r81/ping-checker-pro/releases/download/ScreenCap/ScreenCapSetup.exe"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "ZipType",
+            "operatingSystem": "Windows 10, Windows 11",
+            "applicationCategory": "UtilitiesApplication",
+            "softwareVersion": "1.0.0",
+            "description": "Lightweight, modern, system-wide Windows text expander featuring delimiter and instant shortcode triggers, dynamic date/time/clipboard/cursor variables, Markdown-to-CF_HTML rich text formatting, clipboard preservation, Backspace undo, per-app exclusions, and JSON import/export.",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "downloadUrl": "https://github.com/Vip3r81/ping-checker-pro/releases/download/ZipType/ZipTypeSetup-1.0.0.exe"
+          }
         }
       ]
     }
@@ -102,6 +116,7 @@
             --accent-amber: #F59E0B;
             --accent-purple: #8B5CF6;
             --accent-emerald: #059669;
+            --accent-rose: #F43F5E;
             --dark-bg: #0B0F19;
             --dark-card: #131B2E;
             --dark-card-border: rgba(255, 255, 255, 0.08);
@@ -112,6 +127,10 @@
 
         * { box-sizing: border-box; }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
             background-color: var(--dark-bg);
@@ -119,6 +138,15 @@
             margin: 0;
             line-height: 1.6;
             overflow-x: hidden;
+        }
+
+        code {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.86em;
+            background: rgba(255, 255, 255, 0.07);
+            color: #E2E8F0;
+            padding: 2px 6px;
+            border-radius: 5px;
         }
 
         /* --- STICKY NAVBAR --- */
@@ -129,17 +157,17 @@
             background: rgba(11, 15, 25, 0.88);
             backdrop-filter: blur(14px);
             border-bottom: 1px solid var(--dark-card-border);
-            padding: 16px 0;
+            padding: 15px 0;
         }
 
         .nav-container {
-            max-width: 1320px;
+            max-width: 1380px;
             margin: 0 auto;
             padding: 0 24px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 20px;
+            gap: 16px;
         }
 
         .brand-logo {
@@ -149,7 +177,7 @@
             text-decoration: none;
             color: white;
             font-weight: 800;
-            font-size: 1.12rem;
+            font-size: 1.08rem;
             letter-spacing: -0.4px;
             white-space: nowrap;
             flex-shrink: 0;
@@ -170,13 +198,13 @@
         .nav-right {
             display: flex;
             align-items: center;
-            gap: 18px;
+            gap: 14px;
         }
 
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 9px;
             list-style: none;
             margin: 0;
             padding: 0;
@@ -185,7 +213,7 @@
         .nav-links a {
             color: var(--text-muted);
             text-decoration: none;
-            font-size: 0.87rem;
+            font-size: 0.85rem;
             font-weight: 500;
             white-space: nowrap;
             transition: all 0.2s ease;
@@ -199,7 +227,7 @@
             gap: 6px;
             color: #E2E8F0;
             font-weight: 600;
-            padding: 5px 11px;
+            padding: 5px 10px;
             border-radius: 9999px;
             background: rgba(255, 255, 255, 0.045);
             border: 1px solid rgba(255, 255, 255, 0.1);
@@ -216,11 +244,13 @@
         .nav-tool-purple .nav-tool-dot { background: #C084FC; box-shadow: 0 0 6px rgba(192, 132, 252, 0.7); }
         .nav-tool-green .nav-tool-dot { background: #34D399; box-shadow: 0 0 6px rgba(52, 211, 153, 0.7); }
         .nav-tool-amber .nav-tool-dot { background: #FBBF24; box-shadow: 0 0 6px rgba(251, 191, 36, 0.7); }
+        .nav-tool-rose .nav-tool-dot { background: #FB7185; box-shadow: 0 0 6px rgba(251, 113, 133, 0.7); }
 
         .nav-links a.nav-tool-cyan:hover { background: rgba(0, 198, 255, 0.12); border-color: rgba(0, 198, 255, 0.45); color: white; }
         .nav-links a.nav-tool-purple:hover { background: rgba(168, 85, 247, 0.12); border-color: rgba(168, 85, 247, 0.45); color: white; }
         .nav-links a.nav-tool-green:hover { background: rgba(16, 185, 129, 0.12); border-color: rgba(16, 185, 129, 0.45); color: white; }
         .nav-links a.nav-tool-amber:hover { background: rgba(245, 158, 11, 0.12); border-color: rgba(245, 158, 11, 0.45); color: white; }
+        .nav-links a.nav-tool-rose:hover { background: rgba(244, 63, 94, 0.12); border-color: rgba(244, 63, 94, 0.45); color: white; }
 
         .nav-divider {
             width: 1px;
@@ -238,8 +268,8 @@
 
         .bmc-btn-container .bmc-btn {
             height: 38px !important;
-            padding: 0 16px !important;
-            font-size: 0.88rem !important;
+            padding: 0 15px !important;
+            font-size: 0.86rem !important;
             border-radius: 9999px !important;
             line-height: 38px !important;
             box-shadow: 0 4px 14px rgba(255, 221, 0, 0.3) !important;
@@ -265,6 +295,12 @@
 
         .container {
             max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .container-wide {
+            max-width: 1320px;
             margin: 0 auto;
             padding: 0 24px;
         }
@@ -301,7 +337,7 @@
         }
 
         h1 {
-            font-size: 3.5rem;
+            font-size: 3.4rem;
             font-weight: 800;
             margin: 0 0 18px;
             letter-spacing: -2px;
@@ -313,9 +349,9 @@
 
         .hero-subtext {
             color: var(--text-muted);
-            max-width: 820px;
+            max-width: 860px;
             margin: 0 auto 40px;
-            font-size: 1.2rem;
+            font-size: 1.16rem;
             font-weight: 400;
         }
 
@@ -323,9 +359,9 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 16px;
+            gap: 14px;
             flex-wrap: wrap;
-            margin-bottom: 40px;
+            margin-bottom: 36px;
         }
 
         .btn-tool {
@@ -333,8 +369,8 @@
             align-items: center;
             gap: 10px;
             color: white;
-            padding: 15px 28px;
-            font-size: 1rem;
+            padding: 14px 24px;
+            font-size: 0.98rem;
             font-weight: 700;
             text-decoration: none;
             border-radius: 12px;
@@ -377,10 +413,20 @@
             box-shadow: 0 15px 35px rgba(245, 158, 11, 0.45);
         }
 
+        .btn-rose {
+            background: linear-gradient(135deg, #E11D48, #F43F5E);
+            box-shadow: 0 10px 25px rgba(225, 29, 72, 0.35);
+        }
+        .btn-rose:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(244, 63, 94, 0.45);
+        }
+
         /* --- TOOL SHOWCASE SECTION --- */
         .tool-showcase {
             padding: 90px 0;
             border-bottom: 1px solid var(--dark-card-border);
+            scroll-margin-top: 72px;
         }
 
         .tool-showcase.alt-bg {
@@ -402,6 +448,7 @@
         .badge-purple { background: rgba(168, 85, 247, 0.15); color: #C084FC; border: 1px solid rgba(168, 85, 247, 0.3); }
         .badge-green { background: rgba(16, 185, 129, 0.15); color: #34D399; border: 1px solid rgba(16, 185, 129, 0.3); }
         .badge-amber { background: rgba(245, 158, 11, 0.15); color: #FBBF24; border: 1px solid rgba(245, 158, 11, 0.3); }
+        .badge-rose { background: rgba(244, 63, 94, 0.15); color: #FB7185; border: 1px solid rgba(244, 63, 94, 0.3); }
 
         .tool-title {
             font-size: 2.4rem;
@@ -414,7 +461,7 @@
         .tool-desc {
             color: var(--text-muted);
             font-size: 1.1rem;
-            max-width: 780px;
+            max-width: 800px;
             margin-bottom: 40px;
         }
 
@@ -503,21 +550,23 @@
         /* --- WORKFLOW INTEGRATION --- */
         .workflow-section {
             padding: 95px 0;
-            background: #0B0F19;
+            background: #0F172A;
             text-align: center;
+            border-bottom: 1px solid var(--dark-card-border);
+            scroll-margin-top: 72px;
         }
 
         .workflow-grid {
             display: grid;
-            grid-template-columns: 1fr 28px 1fr 28px 1fr 28px 1fr;
-            gap: 12px;
-            align-items: center;
+            grid-template-columns: 1fr 22px 1fr 22px 1fr 22px 1fr 22px 1fr;
+            gap: 10px;
+            align-items: stretch;
             margin-top: 50px;
         }
 
         .workflow-card {
             background: var(--dark-card);
-            padding: 28px 22px;
+            padding: 24px 18px;
             border-radius: 18px;
             border: 1px solid var(--dark-card-border);
             text-align: left;
@@ -528,7 +577,7 @@
 
         .step-number {
             font-family: 'JetBrains Mono', monospace;
-            font-size: 0.8rem;
+            font-size: 0.76rem;
             font-weight: 700;
             color: var(--accent-cyan);
             background: rgba(0, 198, 255, 0.15);
@@ -540,7 +589,7 @@
         }
 
         .arrow-divider {
-            font-size: 1.8rem;
+            font-size: 1.5rem;
             color: var(--text-muted);
             display: flex;
             align-items: center;
@@ -550,15 +599,16 @@
         /* --- COMPARISON TABLE --- */
         .comparison-section {
             padding: 85px 0;
-            background: #0F172A;
-            border-top: 1px solid var(--dark-card-border);
+            background: #0B0F19;
+            border-bottom: 1px solid var(--dark-card-border);
+            scroll-margin-top: 72px;
         }
 
         .table-wrapper {
             background: var(--dark-card);
             border-radius: 16px;
             border: 1px solid var(--dark-card-border);
-            overflow: hidden;
+            overflow-x: auto;
             margin-top: 40px;
         }
 
@@ -566,18 +616,21 @@
             width: 100%;
             border-collapse: collapse;
             text-align: left;
+            min-width: 860px;
         }
 
         th, td {
-            padding: 15px 18px;
+            padding: 14px 15px;
             border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-            font-size: 0.9rem;
+            font-size: 0.87rem;
+            vertical-align: top;
         }
 
         th {
             background: rgba(255, 255, 255, 0.03);
             color: white;
             font-weight: 700;
+            white-space: nowrap;
         }
 
         td { color: var(--text-muted); }
@@ -586,20 +639,22 @@
         /* --- DOWNLOAD CENTER & ADMIN ALERT --- */
         .download-center {
             padding: 95px 0;
-            background: #0B0F19;
+            background: #0F172A;
             text-align: center;
+            scroll-margin-top: 72px;
         }
 
         .download-cards {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 22px;
             margin-top: 40px;
         }
 
         .download-card {
             background: var(--dark-card);
-            padding: 32px 20px;
+            padding: 32px 22px;
             border-radius: 20px;
             border: 1px solid var(--dark-card-border);
             display: flex;
@@ -607,12 +662,16 @@
             align-items: center;
             transition: all 0.3s ease;
             text-align: center;
+            flex: 1 1 300px;
+            max-width: 360px;
         }
 
         .download-card .btn-tool {
-            padding: 14px 16px;
-            font-size: 0.9rem;
+            padding: 13px 16px;
+            font-size: 0.88rem;
             margin-top: auto;
+            width: 100%;
+            justify-content: center;
         }
 
         .download-card:hover {
@@ -623,6 +682,17 @@
         .download-card-icon {
             font-size: 2.4rem;
             margin-bottom: 12px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .download-card-icon img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+            display: block;
         }
 
         .security-alert {
@@ -652,27 +722,25 @@
         footer a { color: var(--accent-cyan); text-decoration: none; }
         footer a:hover { text-decoration: underline; }
 
-        @media (max-width: 1220px) {
+        @media (max-width: 1280px) {
             .nav-container { flex-wrap: wrap; gap: 12px 20px; justify-content: center; }
-            .nav-right { flex-wrap: wrap; justify-content: center; gap: 14px; }
-            .nav-links { flex-wrap: wrap; justify-content: center; gap: 8px 12px; }
+            .nav-right { flex-wrap: wrap; justify-content: center; gap: 12px; }
+            .nav-links { flex-wrap: wrap; justify-content: center; gap: 8px 10px; }
             .nav-divider { display: none; }
         }
 
-        @media (max-width: 1120px) {
-            .download-cards { grid-template-columns: repeat(2, 1fr); }
-            .workflow-grid { grid-template-columns: 1fr; gap: 20px; }
-            .arrow-divider { transform: rotate(90deg); margin: 6px 0; }
+        @media (max-width: 1180px) {
+            .workflow-grid { grid-template-columns: 1fr; gap: 16px; }
+            .arrow-divider { transform: rotate(90deg); margin: 4px 0; }
         }
 
         @media (max-width: 990px) {
             .showcase-grid, .showcase-grid.reverse { grid-template-columns: 1fr; }
-            h1 { font-size: 2.6rem; }
-            .table-wrapper { overflow-x: auto; }
+            h1 { font-size: 2.5rem; }
         }
 
         @media (max-width: 640px) {
-            .download-cards { grid-template-columns: 1fr; }
+            .download-card { max-width: 100%; flex-basis: 100%; }
         }
     </style>
 </head>
@@ -691,6 +759,7 @@
                 <li><a href="#ip-scanner" class="nav-tool-link nav-tool-purple"><span class="nav-tool-dot"></span>IP Scanner Pro</a></li>
                 <li><a href="#data-copier" class="nav-tool-link nav-tool-green"><span class="nav-tool-dot"></span>DataCopier Pro</a></li>
                 <li><a href="#screencap" class="nav-tool-link nav-tool-amber"><span class="nav-tool-dot"></span>ScreenCap</a></li>
+                <li><a href="#ziptype" class="nav-tool-link nav-tool-rose"><span class="nav-tool-dot"></span>ZipType</a></li>
                 <li class="nav-divider" aria-hidden="true"></li>
                 <li><a href="#workflow">Workflow</a></li>
                 <li><a href="#comparison">Specs</a></li>
@@ -710,9 +779,9 @@
             <span class="badge-pulse"></span>
             Windows IT Utilities Suite • 2026 Edition
         </div>
-        <h1>Essential Windows Tools for Diagnostics, Discovery, Migration & Capture</h1>
+        <h1>Essential Windows Tools for Diagnostics, Discovery, Migration, Capture &amp; Productivity</h1>
         <p class="hero-subtext">
-            Four ultra-fast Windows applications engineered for IT engineers, system administrators, and power users. Monitor latency with <strong>Ping Checker Pro 2</strong>, discover network infrastructure with <strong>IP Scanner Pro</strong>, migrate high-throughput datasets with <strong>DataCopier Pro</strong>, and capture, redact &amp; annotate screenshots with <strong>ScreenCap</strong>.
+            Five ultra-fast Windows applications engineered for IT engineers, system administrators, and power users. Monitor latency with <strong>Ping Checker Pro 2</strong>, discover network infrastructure with <strong>IP Scanner Pro</strong>, migrate high-throughput datasets with <strong>DataCopier Pro</strong>, capture, redact &amp; annotate screenshots with <strong>ScreenCap</strong>, and expand text snippets system-wide with <strong>ZipType</strong>.
         </p>
 
         <div class="cta-group">
@@ -732,6 +801,10 @@
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                 ScreenCap
             </a>
+            <a href="https://github.com/Vip3r81/ping-checker-pro/releases/download/ZipType/ZipTypeSetup-1.0.0.exe" class="btn-tool btn-rose">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                ZipType
+            </a>
         </div>
     </div>
 </section>
@@ -739,7 +812,7 @@
 <!-- TOOL 1: PING CHECKER PRO 2 -->
 <section id="ping-checker" class="tool-showcase">
     <div class="container">
-        <span class="tool-header-badge badge-cyan">Tool 1 • Latency & Stability Monitor</span>
+        <span class="tool-header-badge badge-cyan">Tool 1 • Latency &amp; Stability Monitor</span>
         <h2 class="tool-title">Ping Checker Pro 2</h2>
         <p class="tool-desc">
             Continuous multi-target ICMP latency graphing with 7-day timeline scrubbing, custom packet payload sizes (32B – 1472B MTU), keyboard shortcuts, and asynchronous audit logging.
@@ -785,7 +858,7 @@
                     <div class="bullet-icon">📜</div>
                     <div>
                         <div class="bullet-title">Asynchronous Audit Logging</div>
-                        <p class="bullet-text">Non-blocking background thread writes timestamped logs to <code>ping_log.txt</code> without UI lag. Features dual timestamps (<code>History Since</code> & <code>Last Start</code>).</p>
+                        <p class="bullet-text">Non-blocking background thread writes timestamped logs to <code>ping_log.txt</code> without UI lag. Features dual timestamps (<code>History Since</code> &amp; <code>Last Start</code>).</p>
                     </div>
                 </div>
             </div>
@@ -796,10 +869,10 @@
 <!-- TOOL 2: IP SCANNER PRO -->
 <section id="ip-scanner" class="tool-showcase alt-bg">
     <div class="container">
-        <span class="tool-header-badge badge-purple">Tool 2 • Subnet & Device Discovery</span>
+        <span class="tool-header-badge badge-purple">Tool 2 • Subnet &amp; Device Discovery</span>
         <h2 class="tool-title">IP Scanner Pro</h2>
         <p class="tool-desc">
-            Fast multi-threaded network scanner that parses local subnets, resolves MAC addresses & IEEE OUI hardware vendors, detects open ports/services, and exports audit reports.
+            Fast multi-threaded network scanner that parses local subnets, resolves MAC addresses &amp; IEEE OUI hardware vendors, detects open ports/services, and exports audit reports.
         </p>
 
         <div class="showcase-grid reverse">
@@ -807,7 +880,7 @@
                 <div class="bullet-item">
                     <div class="bullet-icon">🔍</div>
                     <div>
-                        <div class="bullet-title">Subnet & IP Range Scanning</div>
+                        <div class="bullet-title">Subnet &amp; IP Range Scanning</div>
                         <p class="bullet-text">Auto-detects active local subnet ranges (e.g. <code>192.168.1.0/24</code>, <code>192.168.88.1-254</code>) or custom IP lists with high-speed parallel worker threads.</p>
                     </div>
                 </div>
@@ -815,7 +888,7 @@
                 <div class="bullet-item">
                     <div class="bullet-icon">🏷️</div>
                     <div>
-                        <div class="bullet-title">MAC & Hardware Vendor Resolution</div>
+                        <div class="bullet-title">MAC &amp; Hardware Vendor Resolution</div>
                         <p class="bullet-text">Uses Win32 SendARP API and ARP cache lookups to resolve MAC addresses and identify manufacturers (Apple, Cisco, Ubiquiti, Synology, Raspberry Pi, etc.).</p>
                     </div>
                 </div>
@@ -823,7 +896,7 @@
                 <div class="bullet-item">
                     <div class="bullet-icon">🔌</div>
                     <div>
-                        <div class="bullet-title">Port & Service Fingerprinting</div>
+                        <div class="bullet-title">Port &amp; Service Fingerprinting</div>
                         <p class="bullet-text">Scans common operational ports (HTTP, HTTPS, SSH, RDP, SMB, VNC, SNMP, Printer) and automatically categorizes active network hardware.</p>
                     </div>
                 </div>
@@ -831,7 +904,7 @@
                 <div class="bullet-item">
                     <div class="bullet-icon">📋</div>
                     <div>
-                        <div class="bullet-title">Host Inspector & Reporting</div>
+                        <div class="bullet-title">Host Inspector &amp; Reporting</div>
                         <p class="bullet-text">Dedicated Host Inspector pane with quick remote shortcuts (HTTP, HTTPS, RDP, WOL, Deep Scan) and instant CSV/JSON/HTML report exports.</p>
                     </div>
                 </div>
@@ -842,7 +915,7 @@
                     <div class="dot dot-red"></div>
                     <div class="dot dot-yellow"></div>
                     <div class="dot dot-green"></div>
-                    <span class="window-title">IP Scanner Pro - [Subnet & Asset Auditor]</span>
+                    <span class="window-title">IP Scanner Pro - [Subnet &amp; Asset Auditor]</span>
                 </div>
                 <img src="./ipscanner.png" alt="IP Scanner Pro network discovery interface showing active IP table and host inspector pane" class="screenshot-img">
             </div>
@@ -853,7 +926,7 @@
 <!-- TOOL 3: DATACOPIER PRO -->
 <section id="data-copier" class="tool-showcase">
     <div class="container">
-        <span class="tool-header-badge badge-green">Tool 3 • Fast & Resilient File Copier</span>
+        <span class="tool-header-badge badge-green">Tool 3 • Fast &amp; Resilient File Copier</span>
         <h2 class="tool-title">DataCopier Pro</h2>
         <p class="tool-desc">
             High-speed Windows data migration and synchronization engine combining raw FastCopy multi-threaded throughput with Roadkil's Unstoppable Copier fault-tolerant sector recovery.
@@ -865,7 +938,7 @@
                     <div class="dot dot-red"></div>
                     <div class="dot dot-yellow"></div>
                     <div class="dot dot-green"></div>
-                    <span class="window-title">DataCopier Pro - [Fast & Resilient Engine]</span>
+                    <span class="window-title">DataCopier Pro - [Fast &amp; Resilient Engine]</span>
                 </div>
                 <img src="./datacopierpro.png" alt="DataCopier Pro interface displaying speed metrics, sync modes, and progress meters" class="screenshot-img">
             </div>
@@ -898,7 +971,7 @@
                 <div class="bullet-item">
                     <div class="bullet-icon">🔄</div>
                     <div>
-                        <div class="bullet-title">Sync Mirroring, Dry-Run & Safe Deletes</div>
+                        <div class="bullet-title">Sync Mirroring, Dry-Run &amp; Safe Deletes</div>
                         <p class="bullet-text">Supports Diff (newer only), Sync/Mirror, and Full Overwrite. Obsolete sync deletions route safely to the Windows Recycle Bin, with full Dry-Run simulation.</p>
                     </div>
                 </div>
@@ -910,7 +983,7 @@
 <!-- TOOL 4: SCREENCAP -->
 <section id="screencap" class="tool-showcase alt-bg">
     <div class="container">
-        <span class="tool-header-badge badge-amber">Tool 4 • Screenshot, OCR & Annotation Suite</span>
+        <span class="tool-header-badge badge-amber">Tool 4 • Screenshot, OCR &amp; Annotation Suite</span>
         <h2 class="tool-title">ScreenCap</h2>
         <p class="tool-desc">
             Lightweight native Windows screenshot and vector annotation utility built with C# / .NET 8 WPF and SkiaSharp. Runs quietly in the system tray (~16 MB RAM) with conflict-free global hotkeys and an optional 1-click <code>PrintScreen</code> preset.
@@ -921,7 +994,7 @@
                 <div class="bullet-item">
                     <div class="bullet-icon">📸</div>
                     <div>
-                        <div class="bullet-title">Precision Multi-Mode & Scrolling Capture</div>
+                        <div class="bullet-title">Precision Multi-Mode &amp; Scrolling Capture</div>
                         <p class="bullet-text">Capture frozen regions with an 8&times; magnifier loupe and live <code>W &times; H</code> readout, DWM shadow-trimmed active windows, full multi-monitor screens, timed delays, or auto-stitched scrolling regions.</p>
                     </div>
                 </div>
@@ -929,7 +1002,7 @@
                 <div class="bullet-item">
                     <div class="bullet-icon">✏️</div>
                     <div>
-                        <div class="bullet-title">Vector Annotation & Edge Effects</div>
+                        <div class="bullet-title">Vector Annotation &amp; Edge Effects</div>
                         <p class="bullet-text">Mark up screenshots with arrows, curved arrows, speech callouts, auto-incrementing step counters (<code>1, 2, 3...</code>), highlighters, spotlights, zoom magnifiers, 48 vector stamps, and transparent drop shadows or ripped-paper edges.</p>
                     </div>
                 </div>
@@ -937,7 +1010,7 @@
                 <div class="bullet-item">
                     <div class="bullet-icon">🔒</div>
                     <div>
-                        <div class="bullet-title">Built-In Windows OCR & Auto-Redact</div>
+                        <div class="bullet-title">Built-In Windows OCR &amp; Auto-Redact</div>
                         <p class="bullet-text">Extract selectable text straight from any screen region to your clipboard via <code>Windows.Media.Ocr</code>, or one-click Auto-Redact sensitive emails, IP addresses, cards, and keys with pixelate or Gaussian blur.</p>
                     </div>
                 </div>
@@ -945,7 +1018,7 @@
                 <div class="bullet-item">
                     <div class="bullet-icon">📌</div>
                     <div>
-                        <div class="bullet-title">Pin to Screen, History & Instant Export</div>
+                        <div class="bullet-title">Pin to Screen, History &amp; Instant Export</div>
                         <p class="bullet-text">Float captures as always-on-top reference windows (<code>P</code>), revisit your last 15 captures in History, toggle Dark/Light themes, and copy or save directly to PNG, JPG, or WebP.</p>
                     </div>
                 </div>
@@ -956,7 +1029,7 @@
                     <div class="dot dot-red"></div>
                     <div class="dot dot-yellow"></div>
                     <div class="dot dot-green"></div>
-                    <span class="window-title">ScreenCap - [Screenshot & Vector Editor]</span>
+                    <span class="window-title">ScreenCap - [Screenshot &amp; Vector Editor]</span>
                 </div>
                 <img src="./ScreenCap.png" alt="ScreenCap Editor interface displaying vector annotation tools, color palette, effects, and instant copy/save actions" class="screenshot-img">
             </div>
@@ -964,19 +1037,76 @@
     </div>
 </section>
 
+<!-- TOOL 5: ZIPTYPE -->
+<section id="ziptype" class="tool-showcase">
+    <div class="container">
+        <span class="tool-header-badge badge-rose">Tool 5 • System-Wide Text Expander</span>
+        <h2 class="tool-title">ZipType</h2>
+        <p class="tool-desc">
+            Lightweight, modern, system-wide Windows text expander built with C# / .NET 8 WPF. Runs quietly in the system tray on a dedicated low-level Win32 hook thread, expanding shortcodes into dynamic or rich-text snippets across any application with sub-millisecond responsiveness.
+        </p>
+
+        <div class="showcase-grid">
+            <div class="window-frame">
+                <div class="window-header">
+                    <div class="dot dot-red"></div>
+                    <div class="dot dot-yellow"></div>
+                    <div class="dot dot-green"></div>
+                    <span class="window-title">ZipType - [Text Expander &amp; Snippet Manager]</span>
+                </div>
+                <img src="./ZipType.png" alt="ZipType Text Expander interface displaying shortcode snippets, tags, dynamic placeholders, and trigger behavior controls" class="screenshot-img">
+            </div>
+
+            <div class="feature-bullets">
+                <div class="bullet-item">
+                    <div class="bullet-icon">⚡</div>
+                    <div>
+                        <div class="bullet-title">Delimiter &amp; Instant System-Wide Expansion</div>
+                        <p class="bullet-text">Expand shortcodes like <code>;sig</code>, <code>;date</code>, or <code>;@</code> in any Windows app. Choose delimiter mode (<code>Space</code>, <code>Tab</code>, <code>Enter</code>) or instant triggers, with optional case sensitivity, hot-reload edits, and 1-tap <code>Backspace</code> undo.</p>
+                    </div>
+                </div>
+
+                <div class="bullet-item">
+                    <div class="bullet-icon">🧩</div>
+                    <div>
+                        <div class="bullet-title">Dynamic Variables &amp; Smart Caret Placement</div>
+                        <p class="bullet-text">Inject live <code>{{date}}</code>, <code>{{time}}</code> (with custom formats), and <code>{{clipboard}}</code> values at expansion time, plus <code>{{cursor}}</code> to automatically reposition your caret right where you need to type next.</p>
+                    </div>
+                </div>
+
+                <div class="bullet-item">
+                    <div class="bullet-icon">📝</div>
+                    <div>
+                        <div class="bullet-title">Rich Text Formatting &amp; Clipboard Safety</div>
+                        <p class="bullet-text">Convert Markdown-style bold, italic, underline, inline code, bullet/numbered lists, and links into native Windows <code>CF_HTML</code> with clean plain-text fallback—while preserving and restoring your previous clipboard.</p>
+                    </div>
+                </div>
+
+                <div class="bullet-item">
+                    <div class="bullet-icon">🛡️</div>
+                    <div>
+                        <div class="bullet-title">App Exclusions, Quick Add &amp; JSON Portability</div>
+                        <p class="bullet-text">Auto-pauses in password managers (1Password, Bitwarden, KeePass, etc.) and while editing ZipType. Capture new snippets anywhere with <code>Ctrl+Alt+N</code>, organize by tags, toggle Dark/Light themes, and import or export JSON.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- WORKFLOW INTEGRATION -->
 <section id="workflow" class="workflow-section">
-    <div class="container">
+    <div class="container-wide">
         <h2 style="font-size: 2.2rem; font-weight: 800; color: white; margin: 0 0 12px;">Complete IT Lifecycle Workflow</h2>
-        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 760px; margin: 0 auto 40px;">
-            Harness all four specialized utilities together for full discovery, ongoing quality assurance, high-performance data migration, and instant visual documentation.
+        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 780px; margin: 0 auto 40px;">
+            Harness all five specialized utilities together for full discovery, ongoing quality assurance, high-performance data migration, visual documentation, and instant response automation.
         </p>
 
         <div class="workflow-grid">
             <div class="workflow-card">
                 <span class="step-number">STEP 1 • DISCOVER</span>
-                <h3 style="color: white; margin: 0 0 10px; font-size: 1.25rem;">IP Scanner Pro</h3>
-                <p style="color: var(--text-muted); margin: 0; font-size: 0.95rem;">
+                <h3 style="color: white; margin: 0 0 10px; font-size: 1.18rem;">IP Scanner Pro</h3>
+                <p style="color: var(--text-muted); margin: 0; font-size: 0.92rem;">
                     Sweep local subnets to audit connected workstations, IoT hardware, NAS servers, access points, and open management ports.
                 </p>
             </div>
@@ -985,8 +1115,8 @@
 
             <div class="workflow-card">
                 <span class="step-number">STEP 2 • MONITOR</span>
-                <h3 style="color: white; margin: 0 0 10px; font-size: 1.25rem;">Ping Checker Pro 2</h3>
-                <p style="color: var(--text-muted); margin: 0; font-size: 0.95rem;">
+                <h3 style="color: white; margin: 0 0 10px; font-size: 1.18rem;">Ping Checker Pro 2</h3>
+                <p style="color: var(--text-muted); margin: 0; font-size: 0.92rem;">
                     Pinpoint packet drops, ISP jitter, and gateway timeouts by tracking target hosts with 7-day memory graphs and pause scrubbing.
                 </p>
             </div>
@@ -995,8 +1125,8 @@
 
             <div class="workflow-card">
                 <span class="step-number">STEP 3 • MIGRATE</span>
-                <h3 style="color: white; margin: 0 0 10px; font-size: 1.25rem;">DataCopier Pro</h3>
-                <p style="color: var(--text-muted); margin: 0; font-size: 0.95rem;">
+                <h3 style="color: white; margin: 0 0 10px; font-size: 1.18rem;">DataCopier Pro</h3>
+                <p style="color: var(--text-muted); margin: 0; font-size: 0.92rem;">
                     Perform lightning-fast backups and file transfers between drives or network shares with total timestamp fidelity and sector rescue.
                 </p>
             </div>
@@ -1005,9 +1135,19 @@
 
             <div class="workflow-card">
                 <span class="step-number">STEP 4 • DOCUMENT</span>
-                <h3 style="color: white; margin: 0 0 10px; font-size: 1.25rem;">ScreenCap</h3>
-                <p style="color: var(--text-muted); margin: 0; font-size: 0.95rem;">
+                <h3 style="color: white; margin: 0 0 10px; font-size: 1.18rem;">ScreenCap</h3>
+                <p style="color: var(--text-muted); margin: 0; font-size: 0.92rem;">
                     Capture diagnostic views, auto-redact sensitive IPs or credentials, annotate step-by-step runbooks, and extract text via OCR for tickets.
+                </p>
+            </div>
+
+            <div class="arrow-divider">➔</div>
+
+            <div class="workflow-card">
+                <span class="step-number">STEP 5 • AUTOMATE</span>
+                <h3 style="color: white; margin: 0 0 10px; font-size: 1.18rem;">ZipType</h3>
+                <p style="color: var(--text-muted); margin: 0; font-size: 0.92rem;">
+                    Expand repeatable ticket replies, CLI commands, timestamped audit notes, and formatted signatures across every Windows app in milliseconds.
                 </p>
             </div>
         </div>
@@ -1016,10 +1156,10 @@
 
 <!-- COMPARISON MATRIX -->
 <section id="comparison" class="comparison-section">
-    <div class="container">
+    <div class="container-wide">
         <h2 style="font-size: 2.2rem; font-weight: 800; color: white; margin: 0 0 12px; text-align: center;">Tools Specifications Matrix</h2>
-        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 700px; margin: 0 auto 20px; text-align: center;">
-            Compare core technical capabilities across all four Windows utilities.
+        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 720px; margin: 0 auto 20px; text-align: center;">
+            Compare core technical capabilities across all five Windows utilities.
         </p>
 
         <div class="table-wrapper">
@@ -1031,22 +1171,25 @@
                         <th>IP Scanner Pro</th>
                         <th>DataCopier Pro</th>
                         <th>ScreenCap</th>
+                        <th>ZipType</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
                         <td><strong>Core Function</strong></td>
-                        <td>ICMP Latency & Drop Monitoring</td>
-                        <td>Subnet & Device Discovery</td>
-                        <td>High-Throughput File Copy & Sync</td>
-                        <td>Screenshot Capture, OCR & Annotation</td>
+                        <td>ICMP Latency &amp; Drop Monitoring</td>
+                        <td>Subnet &amp; Device Discovery</td>
+                        <td>High-Throughput File Copy &amp; Sync</td>
+                        <td>Screenshot Capture, OCR &amp; Annotation</td>
+                        <td>System-Wide Text Expansion &amp; Snippets</td>
                     </tr>
                     <tr>
                         <td><strong>Primary Protocol / API</strong></td>
                         <td>Raw ICMP Sockets</td>
-                        <td>Win32 SendARP & TCP Sockets</td>
-                        <td>Win32 SetFileTime & FileStream I/O</td>
+                        <td>Win32 SendARP &amp; TCP Sockets</td>
+                        <td>Win32 SetFileTime &amp; FileStream I/O</td>
                         <td>Win32 DWM/GDI, SkiaSharp &amp; Windows OCR</td>
+                        <td>Win32 WH_KEYBOARD_LL, SendInput &amp; CF_HTML</td>
                     </tr>
                     <tr>
                         <td><strong>Concurrency</strong></td>
@@ -1054,6 +1197,7 @@
                         <td>Multi-Threaded Subnet Scan Pool</td>
                         <td>1 to 16 Parallel Worker Threads</td>
                         <td>Async Scrolling Stitch &amp; ~16 MB Tray Footprint</td>
+                        <td>Dedicated High-Priority Win32 Hook Thread</td>
                     </tr>
                     <tr>
                         <td><strong>Special Capabilities</strong></td>
@@ -1061,20 +1205,23 @@
                         <td>IEEE OUI Vendor Lookup, Port Scan</td>
                         <td>Unstoppable Bad Sector Rescue, Dry-Run</td>
                         <td>Auto-Redact PII, Scrolling Capture, Pin to Screen</td>
+                        <td>Dynamic Variables (<code>{{date}}</code>, <code>{{cursor}}</code>), Rich Text, App Exclusions</td>
                     </tr>
                     <tr>
                         <td><strong>Data Preservation</strong></td>
                         <td>Sliding-Window Memory Cap</td>
-                        <td>Live Table & Column Filtering</td>
-                        <td>100ns File & Folder Timestamps + Attributes</td>
+                        <td>Live Table &amp; Column Filtering</td>
+                        <td>100ns File &amp; Folder Timestamps + Attributes</td>
                         <td>Non-Destructive Vector Layers &amp; 15-Capture History</td>
+                        <td>Auto-Saved JSON, Clipboard Preserve/Restore &amp; Backspace Undo</td>
                     </tr>
                     <tr>
-                        <td><strong>Reporting & Output</strong></td>
+                        <td><strong>Reporting &amp; Output</strong></td>
                         <td>Timestamped Text Audit (<code>ping_log.txt</code>)</td>
                         <td>CSV, JSON, HTML Reports</td>
-                        <td>Event Logs & Missed Files CSV Export</td>
+                        <td>Event Logs &amp; Missed Files CSV Export</td>
                         <td>Clipboard, PNG, JPG, WebP &amp; OCR Text</td>
+                        <td>Plain Text, CF_HTML Rich Text &amp; JSON Import/Export</td>
                     </tr>
                     <tr>
                         <td><strong>Distribution</strong></td>
@@ -1082,6 +1229,7 @@
                         <td>Single <code>.exe</code> (Zero Install)</td>
                         <td>Single <code>.exe</code> (Zero Install)</td>
                         <td>Self-Contained Installer (<code>ScreenCapSetup.exe</code>)</td>
+                        <td>Self-Contained Installer (<code>ZipTypeSetup-1.0.0.exe</code>)</td>
                     </tr>
                 </tbody>
             </table>
@@ -1093,8 +1241,8 @@
 <section id="download" class="download-center">
     <div class="container">
         <h2 style="font-size: 2.4rem; font-weight: 800; color: white; margin: 0 0 12px;">Download Center</h2>
-        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 760px; margin: 0 auto;">
-            Download the latest Windows 10 and Windows 11 builds &mdash; portable standalone executables plus a lightweight self-contained installer for ScreenCap.
+        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 780px; margin: 0 auto;">
+            Download the latest Windows 10 and Windows 11 builds &mdash; portable standalone executables plus lightweight self-contained installers for ScreenCap and ZipType.
         </p>
 
         <div class="download-cards">
@@ -1102,7 +1250,7 @@
                 <div class="download-card-icon">⚡</div>
                 <h3 style="color: white; font-size: 1.35rem; margin: 0 0 8px;">Ping Checker Pro 2</h3>
                 <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px;">v2.0 • Real-Time Latency Monitoring</p>
-                <a href="https://github.com/Vip3r81/ping-checker-pro/releases/download/PingCheckerPro2/PingCheckerPro2.exe" class="btn-tool btn-primary" style="width: 100%; justify-content: center;">
+                <a href="https://github.com/Vip3r81/ping-checker-pro/releases/download/PingCheckerPro2/PingCheckerPro2.exe" class="btn-tool btn-primary">
                     Download PingCheckerPro2.exe
                 </a>
             </div>
@@ -1110,8 +1258,8 @@
             <div class="download-card">
                 <div class="download-card-icon">🔍</div>
                 <h3 style="color: white; font-size: 1.35rem; margin: 0 0 8px;">IP Scanner Pro</h3>
-                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px;">v1.0 • Subnet & Device Discovery</p>
-                <a href="https://github.com/Vip3r81/ping-checker-pro/releases/download/IPScanner/IPScanner.exe" class="btn-tool btn-purple" style="width: 100%; justify-content: center;">
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px;">v1.0 • Subnet &amp; Device Discovery</p>
+                <a href="https://github.com/Vip3r81/ping-checker-pro/releases/download/IPScanner/IPScanner.exe" class="btn-tool btn-purple">
                     Download IPScanner.exe
                 </a>
             </div>
@@ -1120,7 +1268,7 @@
                 <div class="download-card-icon">🚀</div>
                 <h3 style="color: white; font-size: 1.35rem; margin: 0 0 8px;">DataCopier Pro</h3>
                 <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px;">v1.0 • High-Speed Resilient File Copier</p>
-                <a href="https://github.com/Vip3r81/ping-checker-pro/releases/download/DataCopierPro/DataCopierPro.exe" class="btn-tool btn-emerald" style="width: 100%; justify-content: center;">
+                <a href="https://github.com/Vip3r81/ping-checker-pro/releases/download/DataCopierPro/DataCopierPro.exe" class="btn-tool btn-emerald">
                     Download DataCopierPro.exe
                 </a>
             </div>
@@ -1128,9 +1276,20 @@
             <div class="download-card">
                 <div class="download-card-icon">📸</div>
                 <h3 style="color: white; font-size: 1.35rem; margin: 0 0 8px;">ScreenCap</h3>
-                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px;">v1.0 • Screenshot, OCR & Annotation</p>
-                <a href="https://github.com/Vip3r81/ping-checker-pro/releases/download/ScreenCap/ScreenCapSetup.exe" class="btn-tool btn-amber" style="width: 100%; justify-content: center;">
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px;">v1.0 • Screenshot, OCR &amp; Annotation</p>
+                <a href="https://github.com/Vip3r81/ping-checker-pro/releases/download/ScreenCap/ScreenCapSetup.exe" class="btn-tool btn-amber">
                     Download ScreenCapSetup.exe
+                </a>
+            </div>
+
+            <div class="download-card">
+                <div class="download-card-icon">
+                    <img src="./ziptype_icon.png" alt="ZipType Icon">
+                </div>
+                <h3 style="color: white; font-size: 1.35rem; margin: 0 0 8px;">ZipType</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px;">v1.0.0 • System-Wide Text Expander</p>
+                <a href="https://github.com/Vip3r81/ping-checker-pro/releases/download/ZipType/ZipTypeSetup-1.0.0.exe" class="btn-tool btn-rose">
+                    Download ZipTypeSetup-1.0.0.exe
                 </a>
             </div>
         </div>
@@ -1139,7 +1298,7 @@
             <span style="font-size: 1.5rem;">🛡️</span>
             <div>
                 <strong>Administrator Privilege Notice:</strong><br>
-                For full low-level hardware capabilities in Ping Checker Pro 2, IP Scanner Pro, and DataCopier Pro (raw ICMP sockets, Win32 SendARP subnet queries, and 100ns timestamp/attribute system file overrides), please right-click the executable files and select <strong>"Run as Administrator"</strong>. ScreenCap installs per-user with no administrator privileges required.
+                For full low-level hardware capabilities in Ping Checker Pro 2, IP Scanner Pro, and DataCopier Pro (raw ICMP sockets, Win32 SendARP subnet queries, and 100ns timestamp/attribute system file overrides), please right-click the executable files and select <strong>"Run as Administrator"</strong>. ScreenCap and ZipType install per-user with no administrator privileges required.
             </div>
         </div>
     </div>
@@ -1149,7 +1308,7 @@
 <footer>
     <div class="container">
         <p style="margin-bottom: 8px;">
-            &copy; 2026 <strong>System & Network Tools</strong>. Stable Release Suite 2.0.
+            &copy; 2026 <strong>System &amp; Network Tools</strong>. Stable Release Suite 2.0.
         </p>
         <p style="margin: 0; font-size: 0.85rem;">
             Designed for stability, precision, and modern IT infrastructure engineering. 
